@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/c2tsh4rk/Norma/llm"
+	"github.com/c2tsh4rk/Norma/tool"
 )
 
 // The global post-tool net caps an oversized text block regardless of the tool.

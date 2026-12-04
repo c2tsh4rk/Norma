@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/compaction"
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/llm"
+	"github.com/c2tsh4rk/Norma/compaction"
+	"github.com/c2tsh4rk/Norma/harness"
+	"github.com/c2tsh4rk/Norma/llm"
 )
 
 type stubCompactor struct{}

@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
+	"github.com/c2tsh4rk/Norma/llm"
 )
 
 // noopCompactor implements Compactor but NOT ContextView: the loop must fall

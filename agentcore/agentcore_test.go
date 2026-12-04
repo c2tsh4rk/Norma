@@ -8,10 +8,10 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/c2tsh4rk/Norma/harness"
+	"github.com/c2tsh4rk/Norma/llm"
+	"github.com/c2tsh4rk/Norma/permission"
+	"github.com/c2tsh4rk/Norma/tool"
 )
 
 func sse(lines ...string) string { return strings.Join(lines, "\n") + "\n" }

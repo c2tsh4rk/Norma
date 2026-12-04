@@ -30,7 +30,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Autumn-27/norma/llm"
+	"github.com/c2tsh4rk/Norma/llm"
 )
 
 // Record is one line of a JSONL transcript.

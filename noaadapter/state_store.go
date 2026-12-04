@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"sync"
 
-	"github.com/Autumn-27/norma/noa"
+	"github.com/c2tsh4rk/Norma/noa"
 )
 
 // stateFileVersion guards against silently misreading a future format.

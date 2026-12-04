@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
+	"github.com/c2tsh4rk/Norma/llm"
 )
 
 // With many skills behind the boundary whose combined size exceeds the total

@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/c2tsh4rk/Norma/llm"
+	"github.com/c2tsh4rk/Norma/permission"
+	"github.com/c2tsh4rk/Norma/tool"
 )
 
 // A tool's InputSchema does two unrelated jobs: it tells the model what to send,
